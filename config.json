@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "runs-on/cache",
+    "synced_tag": "v5.0.7",
+    "synced_commit": "88d90644011a3a9957fd141a106f5a94f9794203",
+    "archived": false
+  }
+}
